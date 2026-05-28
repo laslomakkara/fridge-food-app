@@ -1,0 +1,24 @@
+# Frontend
+from-fridge-front/node_modules
+from-fridge-front/dist
+from-fridge-front/dist-ssr
+
+# Backend
+from-fridge-back/target
+
+# IDE
+.idea
+.vscode
+*.iml
+
+# Logs
+logs
+*.log
+
+# Env
+.env
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
