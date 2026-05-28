@@ -27,7 +27,7 @@
 
 ## Репозиторий
 
-GitHub: https://github.com/laslomakkara/fridge-food
+GitHub: https://github.com/laslomakkara/fridge-food-app
 
 ## Возможности
 
@@ -119,7 +119,7 @@ fridge-food/
 ### 1. Клонировать репозиторий
 
 ```bash
-git clone https://github.com/laslomakkara/fridge-food.git
+git clone https://github.com/laslomakkara/fridge-food-app.git
 cd fridge-food
 ```
 
